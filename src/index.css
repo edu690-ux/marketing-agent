@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #FAFAFA;
+    --bg-card: #FFFFFF;
+    --bg-secondary: #F4F4F5;
+    --border-color: #E4E4E7;
+    --text-primary: #18181B;
+    --text-secondary: #71717A;
+    --brand-primary: #18181B;
+  }
+
+  .dark {
+    --bg-primary: #09090B;
+    --bg-card: #141417;
+    --bg-secondary: #1C1C21;
+    --border-color: #27272A;
+    --text-primary: #FAFAFA;
+    --text-secondary: #A1A1AA;
+    --brand-primary: #FAFAFA;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(160, 160, 160, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(160, 160, 160, 0.45);
+}
+
+/* Notion / Claude Style Button Utilities */
+.yt-btn-primary {
+  @apply bg-neutral-900 hover:bg-neutral-800 dark:bg-white dark:hover:bg-neutral-100 text-white dark:text-neutral-950 font-semibold px-4 py-2 rounded-xl transition-all duration-150 flex items-center justify-center gap-2 text-xs shadow-sm active:scale-[0.98];
+}
+
+.yt-btn-secondary {
+  @apply bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-800 dark:text-neutral-200 font-semibold px-3.5 py-1.5 rounded-xl transition-all duration-150 flex items-center justify-center gap-2 text-xs border border-neutral-200/80 dark:border-neutral-700 active:scale-[0.98];
+}
+
+.yt-chip {
+  @apply px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer transition-colors duration-150 flex items-center gap-1.5;
+}
+
+.yt-card {
+  @apply bg-white dark:bg-yt-darkCard border border-neutral-200 dark:border-yt-darkBorder rounded-2xl shadow-sm transition-all duration-150;
+}
