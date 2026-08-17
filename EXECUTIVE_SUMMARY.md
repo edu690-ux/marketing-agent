@@ -6,7 +6,6 @@
 ### 📌 1. 프로젝트 개요 및 배포 정보
 * **프로젝트명**: YouTube Content Agent Studio (유튜브 커뮤니티 특화 마케팅 멀티 에이전트 스튜디오)
 * **🌐 공식 라이브 데모**: [https://marketing-agent-iceu-690.vercel.app/](https://marketing-agent-iceu-690.vercel.app/)
-* **📂 GitHub 저장소**: [https://github.com/edu690-ux/marketing-agent](https://github.com/edu690-ux/marketing-agent)
 * **핵심 AI 모델**: Google Gemini 3.7 Flash (`gemini-3.7-flash`), Nano Banana 2 Lite / Imagen 3
 * **기술 스택**: React 18, TypeScript, Vite, Tailwind CSS, Google Apps Script (GAS), Vercel
 
